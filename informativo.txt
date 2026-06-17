@@ -1,0 +1,16 @@
+descomprime el geos..
+luego entra al directorio y ejecuta:
+
+todo ahi mismo en el directorio geos..
+./configure --prefix=$HOME/geos-local
+make -j$(nproc)
+make install
+
+luego cd..
+make
+
+
+
+
+
+
