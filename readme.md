@@ -3,9 +3,13 @@
 Implementation accompanying the paper: Efficient Representation and Computation of Topological Relationships Between Polygons Using Compact Data Structures
 
 Authors:
+
 1.- Rodrigo Torres (rtorres@ubiobio.cl)
+
 2.- Mónica Caniupán (mcaniupan@ubiobio.cl)
+
 3.- Gilberto Gutiérrez (ggutierr@ubiobio.cl)
+
 4.- Fernando Santolaya (fsantolaya@ubiobio.cl)
 
 
@@ -19,11 +23,12 @@ See makefile included.
 
 ## Compilation
 decompress before the geos library
+
 make all
+
 ## Usage
 
 see the bash scripts.
-
 
 
 ## License
